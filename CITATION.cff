@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "fewlabels: design and robustness for inference with AI predictions"
+type: software
+authors:
+  - family-names: Imanov
+    given-names: Yunus
+    email: yunus.imanov.fz@student.aztu.edu.az
+    affiliation: >-
+      Department of Engineering Mathematics and Artificial Intelligence,
+      Azerbaijan Technical University, Baku, Azerbaijan
+version: 0.1.0
+date-released: 2026-12-04
+license: MPL-2.0
+repository-code: "https://github.com/yunusimanov/fewlabels"
+url: "https://yunusimanov.github.io/fewlabels"
+abstract: >-
+  fewlabels is a Python library for planning and checking studies that
+  combine a small set of human labels with many AI predictions through
+  prediction-powered inference. It provides label budget planning (sample
+  size, power and cost-optimal allocation), estimators for several
+  correlated AI annotators, clustered data and labels selected with known
+  probabilities, a sensitivity analysis for non-random labelling, and an
+  interface compatible with ppi_py.
+keywords:
+  - prediction-powered inference
+  - AI annotation
+  - label budget
+  - sample size
+  - sensitivity analysis
+  - inverse probability weighting
+  - cluster sampling
+references:
+  - type: article
+    title: "Prediction-powered inference"
+    authors:
+      - family-names: Angelopoulos
+        given-names: Anastasios N.
+      - family-names: Bates
+        given-names: Stephen
+      - family-names: Fannjiang
+        given-names: Clara
+      - family-names: Jordan
+        given-names: Michael I.
+      - family-names: Zrnic
+        given-names: Tijana
+    journal: Science
+    volume: 382
+    issue: 6671
+    start: 669
+    end: 674
+    year: 2023
