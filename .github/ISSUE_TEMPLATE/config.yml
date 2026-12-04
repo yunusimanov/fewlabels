@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://yunusimanov.github.io/fewlabels
+    about: Read the user guide and API reference.
+  - name: Security vulnerability
+    url: https://github.com/yunusimanov/fewlabels/security/advisories/new
+    about: Report security issues privately.
