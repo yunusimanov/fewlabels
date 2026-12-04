@@ -3,7 +3,7 @@
 [![CI](https://github.com/yunusimanov/fewlabels/actions/workflows/ci.yml/badge.svg)](https://github.com/yunusimanov/fewlabels/actions/workflows/ci.yml)
 [![Docs](https://github.com/yunusimanov/fewlabels/actions/workflows/docs.yml/badge.svg)](https://yunusimanov.github.io/fewlabels)
 [![PyPI](https://img.shields.io/pypi/v/fewlabels?label=PyPI&color=blue&style=flat)](https://pypi.org/project/fewlabels/)
-[![Python](https://img.shields.io/pypi/pyversions/fewlabels?label=Python&style=flat)](https://pypi.org/project/fewlabels/)
+[![Python](https://img.shields.io/pypi/pyversions/fewlabels?label=Python&style=flat&cacheSeconds=86400)](https://pypi.org/project/fewlabels/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL_2.0-blue.svg)](LICENSE)
 
 **Design and robustness for inference with AI predictions.**
